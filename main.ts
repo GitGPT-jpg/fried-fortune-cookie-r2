@@ -5,7 +5,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 
-const ENTRY = "Your lucky numbers are 404, 503, and the ticket ID of the bug you were told not to worry about."; // 95 chars — gate is 1–159.
+const ENTRY = "Your lucky numbers are 404, 503, and the ticket number of the bug marked 'won't fix'."; // 85 chars — gate is 1–159.
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 fs.mkdirSync(outDir, { recursive: true });
